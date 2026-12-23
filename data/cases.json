@@ -1,0 +1,16 @@
+[
+    {
+        "name": "simple",
+        "notes": "Thandi will send the data request to the client by Friday.",
+        "expected": [
+            {"title": "Send data request to client", "owner":"Thandi", "deadline": "Friday"}
+        ]
+    },
+    {
+        "name": "tricky",
+        "notes": "Thandi is unable to send the data request to the client by Friday, because she has been put on a new and demanding project. Sam has been assigned to fulfill this request by Friday.",
+        "expected": [
+            {"title":"Send data request to client", "owner": "Sam", "deadline": "Friday"}
+        ]
+    }
+]
